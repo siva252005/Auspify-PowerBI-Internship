@@ -1,2 +1,203 @@
-# Auspify-PowerBI-Internship
-My one-month Power BI internship projects and learning journey at Auspify Technologies.
+# 🎬 Netflix Data Analysis | Power BI Internship
+
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
+![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Preparation-blue)
+![DAX](https://img.shields.io/badge/DAX-Measures-orange)
+![Status](https://img.shields.io/badge/Task%201-Completed-success)
+
+## 📌 Project Overview
+
+This project is part of my **one-month Power BI Internship at Auspify Technologies**.
+
+The project focuses on preparing and validating the Netflix Movies and TV Shows dataset using Power BI and Power Query. It establishes a clean and reliable data foundation for building interactive dashboards and deriving business insights.
+
+## 🎯 Project Objectives
+
+- Import and inspect the Netflix dataset.
+- Understand the dataset structure and data quality.
+- Identify and resolve CSV parsing issues.
+- Apply appropriate data types to each column.
+- Profile and validate the dataset.
+- Create DAX measures to verify record counts and unique identifiers.
+
+## 📊 Dataset Information
+
+| Attribute | Details |
+|---|---|
+| Dataset | Netflix Movies and TV Shows |
+| Source format | CSV |
+| Total records | 8,790 |
+| Total columns | 10 |
+| Data tool | Power BI Desktop |
+
+### Dataset Columns
+
+- `show_id` – Unique content identifier
+- `type` – Movie or TV Show
+- `title` – Content title
+- `director` – Director name
+- `country` – Country of production
+- `date_added` – Date added to Netflix
+- `release_year` – Original release year
+- `rating` – Content maturity rating
+- `duration` – Movie duration or TV show seasons
+- `listed_in` – Content categories and genres
+
+## 🛠️ Tools & Technologies
+
+- **Power BI Desktop** – Data modeling and validation
+- **Power Query** – Data cleaning and transformation
+- **DAX** – Calculated measures and validation
+- **CSV** – Source dataset
+- **Git & GitHub** – Version control and project documentation
+
+## 🔄 Task 1 – Data Preparation Workflow
+
+### 1. Data Import and Inspection
+
+Imported the Netflix CSV dataset into Power BI and inspected its structure, columns, and records using Power Query Editor.
+
+![Power Query Editor](T1_Data_Preparation/Screenshots/01_PowerQuery.png)
+
+### 2. Data Quality Analysis
+
+Enabled Column Quality, Column Distribution, and Column Profile to examine the dataset and understand its values.
+
+![Data Quality Analysis](T1_Data_Preparation/Screenshots/02_DataQuality.png)
+
+### 3. CSV Parsing Correction
+
+Identified a CSV parsing issue involving an embedded line break in a quoted title.
+
+Updated the Power Query M source code to use:
+
+```powerquery
+QuoteStyle = QuoteStyle.Csv
+```
+
+This allows quoted CSV fields containing line breaks to be interpreted correctly.
+
+![CSV Parsing Correction](T1_Data_Preparation/Screenshots/03_CSV_Fix.png)
+
+### 4. Data Type Validation
+
+Reviewed and applied appropriate data types:
+
+| Column | Data Type |
+|---|---|
+| show_id | Text |
+| type | Text |
+| title | Text |
+| director | Text |
+| country | Text |
+| date_added | Date |
+| release_year | Whole Number |
+| rating | Text |
+| duration | Text |
+| listed_in | Text |
+
+The `duration` column was retained as Text because it contains both movie durations and TV show season information.
+
+![Data Types](T1_Data_Preparation/Screenshots/04_DataTypes.png)
+
+### 5. Table Validation
+
+Loaded the prepared dataset into Power BI and verified the table structure and record count.
+
+![Table View](T1_Data_Preparation/Screenshots/05_TableView.png)
+
+### 6. Data Model Inspection
+
+Reviewed the model view and confirmed the prepared dataset was loaded as a single table. No artificial relationships were created.
+
+![Model View](T1_Data_Preparation/Screenshots/06_ModelView.png)
+
+## 📐 DAX Measures
+
+Created the following measures to validate the dataset.
+
+**Total Titles**
+
+```dax
+Total Titles = COUNTROWS(Netflix_Dataset)
+```
+
+**Unique Titles (by show_id)**
+
+```dax
+Unique Titles = DISTINCTCOUNT(Netflix_Dataset[show_id])
+```
+
+**Duplicate IDs**
+
+```dax
+Duplicate IDs = [Total Titles] - [Unique Titles]
+```
+
+## ✅ Data Validation Results
+
+| Validation Metric | Result |
+|---|---:|
+| Total Titles | 8,790 |
+| Unique Titles (show_id) | 8,790 |
+| Duplicate IDs | 0 |
+
+The validation confirms that all 8,790 records have unique `show_id` identifiers.
+
+**Note:** Unique identifiers do not necessarily mean every content title is unique.
+
+### Validation Dashboard
+
+![Validation Dashboard](T1_Data_Preparation/Screenshots/07_Validation.png)
+
+### Duplicate ID Check
+
+![Duplicate ID Check](T1_Data_Preparation/Screenshots/08_DuplicateCheck.png)
+
+## 📁 Project Structure
+
+```text
+Auspify-PowerBI-Internship/
+│
+├── Dataset/
+│   └── Netflix_Dataset.csv
+│
+├── T1_Data_Preparation/
+│   ├── Netflix_Task1_Data_Preparation.pbix
+│   │
+│   └── Screenshots/
+│       ├── 01_PowerQuery.png
+│       ├── 02_DataQuality.png
+│       ├── 03_CSV_Fix.png
+│       ├── 04_DataTypes.png
+│       ├── 05_TableView.png
+│       ├── 06_ModelView.png
+│       ├── 07_Validation.png
+│       └── 08_DuplicateCheck.png
+│
+└── README.md
+```
+
+## 📌 Key Learnings
+
+- Importing and inspecting CSV datasets in Power BI.
+- Understanding Power Query data profiling features.
+- Handling CSV parsing issues involving quoted fields.
+- Applying suitable data types to different columns.
+- Inspecting Power BI table and model views.
+- Creating DAX measures for data validation.
+- Managing project files using Git and GitHub.
+
+## 👨‍💻 Author
+
+**Siva**
+
+Power BI Intern – Auspify Technologies
+
+GitHub: [@siva252005](https://github.com/siva252005)
+
+Project Repository: [Auspify Power BI Internship](https://github.com/siva252005/Auspify-PowerBI-Internship)
+
+---
+
+*This project is part of my practical learning journey in Power BI and Data Analytics.*
