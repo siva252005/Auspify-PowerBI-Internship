@@ -208,7 +208,7 @@ Develop an interactive Power BI dashboard to analyze Netflix Movies and TV Shows
 
 ### 📸 Dashboard Screenshot
 
-![Netflix Content Overview Dashboard](T2_Overview_Dashboard/Screenshots/Netflix_Content_Overview.png)
+![Netflix Content Overview Dashboard](./T2_Overview_Dashboard/Screenshots/Netflix_Content_Overview.png)
 
 ### 📁 Project Files
 
