@@ -154,6 +154,76 @@ The validation confirms that all 8,790 records have unique `show_id` identifiers
 
 ![Duplicate ID Check](T1_Data_Preparation/Screenshots/08_DuplicateCheck.png)
 
+
+---
+
+## 📊 Task 02 – Netflix Content Overview Dashboard
+
+### 🎯 Objective
+
+Develop an interactive Power BI dashboard to analyze Netflix Movies and TV Shows using KPIs, visualizations, and interactive slicers.
+
+### 🛠️ Tools Used
+
+- Microsoft Power BI Desktop
+- Power Query
+- DAX
+- Git and GitHub
+
+### 📌 Dashboard Features
+
+**1. Key Performance Indicators (KPIs)**
+
+- Total Titles: 8,790
+- Total Movies: 6,126
+- Total TV Shows: 2,664
+- Movies Percentage: 69.69%
+- TV Shows Percentage: 30.31%
+
+**2. Data Visualizations**
+
+- Movies vs TV Shows – Doughnut Chart
+- Content by Rating – Top 5 Horizontal Bar Chart
+- Content by Release Year – Column Chart
+
+**3. Interactive Slicers**
+
+- Release Year
+- Content Type
+- Content Rating
+
+### 🎨 Dashboard Design
+
+- Netflix-inspired red and dark theme.
+- Consistent KPI cards and chart panels.
+- Interactive filter panel.
+- Clear titles, labels, and data values.
+
+### 📈 Key Insights
+
+- Movies represent 69.69% of the Netflix catalogue.
+- TV Shows represent 30.31% of the catalogue.
+- TV-MA is the most common content rating in the full dataset.
+- Content additions are concentrated in more recent release years.
+
+### 📸 Dashboard Screenshot
+
+![Netflix Content Overview Dashboard](T2_Overview_Dashboard/Screenshots/Netflix_Content_Overview.png)
+
+### 📁 Project Files
+
+- Power BI Dashboard: `Netflix_Task2_Content_Overview.pbix`
+- Dashboard Screenshot: `Netflix_Content_Overview.png`
+
+### ✅ Validation
+
+- Verified KPI calculations.
+- Tested individual slicer selections.
+- Tested combined slicer interactions.
+- Verified that clearing filters restores the original totals.
+
+**Status:** Completed
+
 ## 📁 Project Structure
 
 ```text
