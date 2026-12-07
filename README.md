@@ -473,7 +473,7 @@ A negative percentage indicates a decrease in yearly content additions compared 
 
 ## 📸 Final Dashboard Screenshot
 
-![Netflix Content Growth Analysis Dashboard](./T4_Growth_Analysis/Screenshots/Netflix_Content_Growth_Analysis.png)
+![Netflix Content Growth Analysis](./T4_Growth_Analysis/Screenshots/Netflix_Content_Growth_Analysis.png)
 
 **Task 4 Status:** Completed
 
