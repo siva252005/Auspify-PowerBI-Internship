@@ -268,7 +268,7 @@ To analyze Netflix's global content distribution and identify trends across coun
 
 ### Dashboard Screenshot
 
-![Netflix Global Content Insights Dashboard](./Task-03-Global-Content-Insights/Screenshots/Netflix_Global_Content_Insights.png)
+![Netflix Global Content Insights Dashboard](./T3_Global_Insights/Screenshots/Netflix_Global_Content_Insights.png)
 
 
 ## 📁 Project Structure
