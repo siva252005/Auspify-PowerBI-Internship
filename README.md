@@ -224,6 +224,53 @@ Develop an interactive Power BI dashboard to analyze Netflix Movies and TV Shows
 
 **Status:** Completed
 
+
+## Task 3: Netflix Global Content Insights Dashboard
+
+### Objective
+To analyze Netflix's global content distribution and identify trends across countries, content types, release years, and ratings using Power BI.
+
+### Tools Used
+- Power BI
+- Power Query
+- DAX
+- Data Visualization
+
+### Dashboard Features
+
+**1. KPI Cards**
+- Total Countries: 86
+- Total Titles: 8,790
+- Total Movies: 6,126
+- Total TV Shows: 2,664
+- Average Titles per Country: 102.21
+
+**2. Interactive Slicers**
+- Release Year
+- Country
+- Content Type
+- Rating
+
+**3. Visualizations**
+- Top 10 Countries by Content
+- Content Release Trend by Year
+- Content Distribution by Rating
+- Top 10 Movies by Country
+- Top 10 TV Shows by Country
+- Movies vs TV Shows Distribution
+
+### Key Insights
+- The United States has the highest content contribution with 3,240 titles.
+- India ranks second with 1,057 titles.
+- Movies account for approximately 69.69% of the total content.
+- TV Shows account for approximately 30.31%.
+- TV-MA is the most common content rating.
+
+### Dashboard Screenshot
+
+![Netflix Global Content Insights Dashboard](./Task-03-Global-Content-Insights/Screenshots/Netflix_Global_Content_Insights.png)
+
+
 ## 📁 Project Structure
 
 ```text
